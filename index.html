@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>Steal an Egg: Beyond Tundra</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="game"></div>
+  <header class="topbar">
+    <div class="logo">🥚 STEAL AN EGG <small>BEYOND TUNDRA</small></div>
+    <div class="wallet"><span>🪙 <b id="coins">500</b></span><span>🥚 <b id="eggCount">0</b></span><span>🐾 <b id="petCount">0</b></span></div>
+  </header>
+  <div id="toast">Explore the map. Walk to the Egg Shop and press E.</div>
+  <div class="controls-hint">WASD move · Mouse look · Space jump · Shift run · E interact · Scroll zoom</div>
+  <section id="shopPanel" class="window hidden">
+    <button class="x" data-close="shop">✕</button><h2>🥚 EGG SHOP</h2>
+    <p>Buy an egg, carry it to an empty slot in your base, then wait for it to hatch.</p>
+    <div id="shopItems"></div>
+  </section>
+  <section id="inventoryPanel" class="window inventory">
+    <h3>🎒 INVENTORY</h3><div id="inventoryList">No pets yet</div>
+  </section>
+  <section id="helpPanel" class="window hidden">
+    <button class="x" data-close="help">✕</button><h2>HOW TO PLAY</h2>
+    <p>1. Buy an egg from the central shop.</p><p>2. Carry it to an empty pad in your base.</p><p>3. Place it on the ground and wait for the timer.</p><p>4. Press E near a ready egg to hatch it.</p><p>5. Visit another base and press E near an egg to steal it.</p>
+  </section>
+  <button id="helpButton" class="small-button">? HELP</button>
+  <div id="prompt"></div><div id="crosshair">+</div>
+  <div id="mobilePad">
+    <div class="dpad"><button data-move="forward">▲</button><div><button data-move="left">◀</button><button data-move="back">▼</button><button data-move="right">▶</button></div></div>
+    <button id="mobileJump">JUMP</button>
+  </div>
+  <script type="module" src="game.js"></script>
+</body>
+</html>
